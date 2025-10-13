@@ -1,0 +1,929 @@
+feature_struct
+Urine output 6h_1
+Urine output 6h_2
+Urine output 6h_3
+Urine output 6h_4
+Urine output 6h_5
+Urine output 6h_6
+Urine output 6h_7
+Urine output 6h_8
+Urine output 6h_9
+Urine output 6h_10
+Urine output 6h_11
+Urine output 6h_12
+Urine output 6h_13
+Urine output 6h_14
+Urine output 6h_15
+Urine output 6h_16
+Urine output 6h_17
+Urine output 6h_18
+Urine output 6h_19
+Urine output 6h_20
+Urine output 6h_21
+Urine output 6h_22
+Urine output 6h_23
+Urine output 6h_24
+Urine output 6h_25
+Urine output 6h_26
+Urine output 6h_27
+Urine output 6h_28
+Urine output 6h_29
+Urine output 6h_30
+Urine output 6h_31
+Urine output 6h_32
+Urine output 6h_33
+Urine output 6h_34
+Urine output 6h_35
+Urine output 6h_36
+Urine output 6h_37
+Urine output 6h_38
+Urine output 6h_39
+Urine output 6h_40
+Urine output 6h_41
+Urine output 6h_42
+Urine output 6h_43
+Urine output 6h_44
+Urine output 6h_45
+Urine output 6h_46
+Urine output 6h_47
+Urine output 6h_48
+Urine output 12h_1
+Urine output 12h_2
+Urine output 12h_3
+Urine output 12h_4
+Urine output 12h_5
+Urine output 12h_6
+Urine output 12h_7
+Urine output 12h_8
+Urine output 12h_9
+Urine output 12h_10
+Urine output 12h_11
+Urine output 12h_12
+Urine output 12h_13
+Urine output 12h_14
+Urine output 12h_15
+Urine output 12h_16
+Urine output 12h_17
+Urine output 12h_18
+Urine output 12h_19
+Urine output 12h_20
+Urine output 12h_21
+Urine output 12h_22
+Urine output 12h_23
+Urine output 12h_24
+Urine output 12h_25
+Urine output 12h_26
+Urine output 12h_27
+Urine output 12h_28
+Urine output 12h_29
+Urine output 12h_30
+Urine output 12h_31
+Urine output 12h_32
+Urine output 12h_33
+Urine output 12h_34
+Urine output 12h_35
+Urine output 12h_36
+Urine output 12h_37
+Urine output 12h_38
+Urine output 12h_39
+Urine output 12h_40
+Urine output 12h_41
+Urine output 12h_42
+Urine output 12h_43
+Urine output 12h_44
+Urine output 12h_45
+Urine output 12h_46
+Urine output 12h_47
+Urine output 12h_48
+Urine output 24h_1
+Urine output 24h_2
+Urine output 24h_3
+Urine output 24h_4
+Urine output 24h_5
+Urine output 24h_6
+Urine output 24h_7
+Urine output 24h_8
+Urine output 24h_9
+Urine output 24h_10
+Urine output 24h_11
+Urine output 24h_12
+Urine output 24h_13
+Urine output 24h_14
+Urine output 24h_15
+Urine output 24h_16
+Urine output 24h_17
+Urine output 24h_18
+Urine output 24h_19
+Urine output 24h_20
+Urine output 24h_21
+Urine output 24h_22
+Urine output 24h_23
+Urine output 24h_24
+Urine output 24h_25
+Urine output 24h_26
+Urine output 24h_27
+Urine output 24h_28
+Urine output 24h_29
+Urine output 24h_30
+Urine output 24h_31
+Urine output 24h_32
+Urine output 24h_33
+Urine output 24h_34
+Urine output 24h_35
+Urine output 24h_36
+Urine output 24h_37
+Urine output 24h_38
+Urine output 24h_39
+Urine output 24h_40
+Urine output 24h_41
+Urine output 24h_42
+Urine output 24h_43
+Urine output 24h_44
+Urine output 24h_45
+Urine output 24h_46
+Urine output 24h_47
+Urine output 24h_48
+Creatinine_1
+Creatinine_2
+Creatinine_3
+Creatinine_4
+Creatinine_5
+Creatinine_6
+Creatinine_7
+Creatinine_8
+Creatinine_9
+Creatinine_10
+Creatinine_11
+Creatinine_12
+Creatinine_13
+Creatinine_14
+Creatinine_15
+Creatinine_16
+Creatinine_17
+Creatinine_18
+Creatinine_19
+Creatinine_20
+Creatinine_21
+Creatinine_22
+Creatinine_23
+Creatinine_24
+Creatinine_25
+Creatinine_26
+Creatinine_27
+Creatinine_28
+Creatinine_29
+Creatinine_30
+Creatinine_31
+Creatinine_32
+Creatinine_33
+Creatinine_34
+Creatinine_35
+Creatinine_36
+Creatinine_37
+Creatinine_38
+Creatinine_39
+Creatinine_40
+Creatinine_41
+Creatinine_42
+Creatinine_43
+Creatinine_44
+Creatinine_45
+Creatinine_46
+Creatinine_47
+Creatinine_48
+Anion gap_1
+Anion gap_2
+Anion gap_3
+Anion gap_4
+Anion gap_5
+Anion gap_6
+Anion gap_7
+Anion gap_8
+Anion gap_9
+Anion gap_10
+Anion gap_11
+Anion gap_12
+Anion gap_13
+Anion gap_14
+Anion gap_15
+Anion gap_16
+Anion gap_17
+Anion gap_18
+Anion gap_19
+Anion gap_20
+Anion gap_21
+Anion gap_22
+Anion gap_23
+Anion gap_24
+Anion gap_25
+Anion gap_26
+Anion gap_27
+Anion gap_28
+Anion gap_29
+Anion gap_30
+Anion gap_31
+Anion gap_32
+Anion gap_33
+Anion gap_34
+Anion gap_35
+Anion gap_36
+Anion gap_37
+Anion gap_38
+Anion gap_39
+Anion gap_40
+Anion gap_41
+Anion gap_42
+Anion gap_43
+Anion gap_44
+Anion gap_45
+Anion gap_46
+Anion gap_47
+Anion gap_48
+Bicarbonate_1
+Bicarbonate_2
+Bicarbonate_3
+Bicarbonate_4
+Bicarbonate_5
+Bicarbonate_6
+Bicarbonate_7
+Bicarbonate_8
+Bicarbonate_9
+Bicarbonate_10
+Bicarbonate_11
+Bicarbonate_12
+Bicarbonate_13
+Bicarbonate_14
+Bicarbonate_15
+Bicarbonate_16
+Bicarbonate_17
+Bicarbonate_18
+Bicarbonate_19
+Bicarbonate_20
+Bicarbonate_21
+Bicarbonate_22
+Bicarbonate_23
+Bicarbonate_24
+Bicarbonate_25
+Bicarbonate_26
+Bicarbonate_27
+Bicarbonate_28
+Bicarbonate_29
+Bicarbonate_30
+Bicarbonate_31
+Bicarbonate_32
+Bicarbonate_33
+Bicarbonate_34
+Bicarbonate_35
+Bicarbonate_36
+Bicarbonate_37
+Bicarbonate_38
+Bicarbonate_39
+Bicarbonate_40
+Bicarbonate_41
+Bicarbonate_42
+Bicarbonate_43
+Bicarbonate_44
+Bicarbonate_45
+Bicarbonate_46
+Bicarbonate_47
+Bicarbonate_48
+Chloride_1
+Chloride_2
+Chloride_3
+Chloride_4
+Chloride_5
+Chloride_6
+Chloride_7
+Chloride_8
+Chloride_9
+Chloride_10
+Chloride_11
+Chloride_12
+Chloride_13
+Chloride_14
+Chloride_15
+Chloride_16
+Chloride_17
+Chloride_18
+Chloride_19
+Chloride_20
+Chloride_21
+Chloride_22
+Chloride_23
+Chloride_24
+Chloride_25
+Chloride_26
+Chloride_27
+Chloride_28
+Chloride_29
+Chloride_30
+Chloride_31
+Chloride_32
+Chloride_33
+Chloride_34
+Chloride_35
+Chloride_36
+Chloride_37
+Chloride_38
+Chloride_39
+Chloride_40
+Chloride_41
+Chloride_42
+Chloride_43
+Chloride_44
+Chloride_45
+Chloride_46
+Chloride_47
+Chloride_48
+Hematocrit_1
+Hematocrit_2
+Hematocrit_3
+Hematocrit_4
+Hematocrit_5
+Hematocrit_6
+Hematocrit_7
+Hematocrit_8
+Hematocrit_9
+Hematocrit_10
+Hematocrit_11
+Hematocrit_12
+Hematocrit_13
+Hematocrit_14
+Hematocrit_15
+Hematocrit_16
+Hematocrit_17
+Hematocrit_18
+Hematocrit_19
+Hematocrit_20
+Hematocrit_21
+Hematocrit_22
+Hematocrit_23
+Hematocrit_24
+Hematocrit_25
+Hematocrit_26
+Hematocrit_27
+Hematocrit_28
+Hematocrit_29
+Hematocrit_30
+Hematocrit_31
+Hematocrit_32
+Hematocrit_33
+Hematocrit_34
+Hematocrit_35
+Hematocrit_36
+Hematocrit_37
+Hematocrit_38
+Hematocrit_39
+Hematocrit_40
+Hematocrit_41
+Hematocrit_42
+Hematocrit_43
+Hematocrit_44
+Hematocrit_45
+Hematocrit_46
+Hematocrit_47
+Hematocrit_48
+Hemoglobin_1
+Hemoglobin_2
+Hemoglobin_3
+Hemoglobin_4
+Hemoglobin_5
+Hemoglobin_6
+Hemoglobin_7
+Hemoglobin_8
+Hemoglobin_9
+Hemoglobin_10
+Hemoglobin_11
+Hemoglobin_12
+Hemoglobin_13
+Hemoglobin_14
+Hemoglobin_15
+Hemoglobin_16
+Hemoglobin_17
+Hemoglobin_18
+Hemoglobin_19
+Hemoglobin_20
+Hemoglobin_21
+Hemoglobin_22
+Hemoglobin_23
+Hemoglobin_24
+Hemoglobin_25
+Hemoglobin_26
+Hemoglobin_27
+Hemoglobin_28
+Hemoglobin_29
+Hemoglobin_30
+Hemoglobin_31
+Hemoglobin_32
+Hemoglobin_33
+Hemoglobin_34
+Hemoglobin_35
+Hemoglobin_36
+Hemoglobin_37
+Hemoglobin_38
+Hemoglobin_39
+Hemoglobin_40
+Hemoglobin_41
+Hemoglobin_42
+Hemoglobin_43
+Hemoglobin_44
+Hemoglobin_45
+Hemoglobin_46
+Hemoglobin_47
+Hemoglobin_48
+Potassium_1
+Potassium_2
+Potassium_3
+Potassium_4
+Potassium_5
+Potassium_6
+Potassium_7
+Potassium_8
+Potassium_9
+Potassium_10
+Potassium_11
+Potassium_12
+Potassium_13
+Potassium_14
+Potassium_15
+Potassium_16
+Potassium_17
+Potassium_18
+Potassium_19
+Potassium_20
+Potassium_21
+Potassium_22
+Potassium_23
+Potassium_24
+Potassium_25
+Potassium_26
+Potassium_27
+Potassium_28
+Potassium_29
+Potassium_30
+Potassium_31
+Potassium_32
+Potassium_33
+Potassium_34
+Potassium_35
+Potassium_36
+Potassium_37
+Potassium_38
+Potassium_39
+Potassium_40
+Potassium_41
+Potassium_42
+Potassium_43
+Potassium_44
+Potassium_45
+Potassium_46
+Potassium_47
+Potassium_48
+Sodium_1
+Sodium_2
+Sodium_3
+Sodium_4
+Sodium_5
+Sodium_6
+Sodium_7
+Sodium_8
+Sodium_9
+Sodium_10
+Sodium_11
+Sodium_12
+Sodium_13
+Sodium_14
+Sodium_15
+Sodium_16
+Sodium_17
+Sodium_18
+Sodium_19
+Sodium_20
+Sodium_21
+Sodium_22
+Sodium_23
+Sodium_24
+Sodium_25
+Sodium_26
+Sodium_27
+Sodium_28
+Sodium_29
+Sodium_30
+Sodium_31
+Sodium_32
+Sodium_33
+Sodium_34
+Sodium_35
+Sodium_36
+Sodium_37
+Sodium_38
+Sodium_39
+Sodium_40
+Sodium_41
+Sodium_42
+Sodium_43
+Sodium_44
+Sodium_45
+Sodium_46
+Sodium_47
+Sodium_48
+Blood Urea Nitrogen_1
+Blood Urea Nitrogen_2
+Blood Urea Nitrogen_3
+Blood Urea Nitrogen_4
+Blood Urea Nitrogen_5
+Blood Urea Nitrogen_6
+Blood Urea Nitrogen_7
+Blood Urea Nitrogen_8
+Blood Urea Nitrogen_9
+Blood Urea Nitrogen_10
+Blood Urea Nitrogen_11
+Blood Urea Nitrogen_12
+Blood Urea Nitrogen_13
+Blood Urea Nitrogen_14
+Blood Urea Nitrogen_15
+Blood Urea Nitrogen_16
+Blood Urea Nitrogen_17
+Blood Urea Nitrogen_18
+Blood Urea Nitrogen_19
+Blood Urea Nitrogen_20
+Blood Urea Nitrogen_21
+Blood Urea Nitrogen_22
+Blood Urea Nitrogen_23
+Blood Urea Nitrogen_24
+Blood Urea Nitrogen_25
+Blood Urea Nitrogen_26
+Blood Urea Nitrogen_27
+Blood Urea Nitrogen_28
+Blood Urea Nitrogen_29
+Blood Urea Nitrogen_30
+Blood Urea Nitrogen_31
+Blood Urea Nitrogen_32
+Blood Urea Nitrogen_33
+Blood Urea Nitrogen_34
+Blood Urea Nitrogen_35
+Blood Urea Nitrogen_36
+Blood Urea Nitrogen_37
+Blood Urea Nitrogen_38
+Blood Urea Nitrogen_39
+Blood Urea Nitrogen_40
+Blood Urea Nitrogen_41
+Blood Urea Nitrogen_42
+Blood Urea Nitrogen_43
+Blood Urea Nitrogen_44
+Blood Urea Nitrogen_45
+Blood Urea Nitrogen_46
+Blood Urea Nitrogen_47
+Blood Urea Nitrogen_48
+White cell count_1
+White cell count_2
+White cell count_3
+White cell count_4
+White cell count_5
+White cell count_6
+White cell count_7
+White cell count_8
+White cell count_9
+White cell count_10
+White cell count_11
+White cell count_12
+White cell count_13
+White cell count_14
+White cell count_15
+White cell count_16
+White cell count_17
+White cell count_18
+White cell count_19
+White cell count_20
+White cell count_21
+White cell count_22
+White cell count_23
+White cell count_24
+White cell count_25
+White cell count_26
+White cell count_27
+White cell count_28
+White cell count_29
+White cell count_30
+White cell count_31
+White cell count_32
+White cell count_33
+White cell count_34
+White cell count_35
+White cell count_36
+White cell count_37
+White cell count_38
+White cell count_39
+White cell count_40
+White cell count_41
+White cell count_42
+White cell count_43
+White cell count_44
+White cell count_45
+White cell count_46
+White cell count_47
+White cell count_48
+Glucose_1
+Glucose_2
+Glucose_3
+Glucose_4
+Glucose_5
+Glucose_6
+Glucose_7
+Glucose_8
+Glucose_9
+Glucose_10
+Glucose_11
+Glucose_12
+Glucose_13
+Glucose_14
+Glucose_15
+Glucose_16
+Glucose_17
+Glucose_18
+Glucose_19
+Glucose_20
+Glucose_21
+Glucose_22
+Glucose_23
+Glucose_24
+Glucose_25
+Glucose_26
+Glucose_27
+Glucose_28
+Glucose_29
+Glucose_30
+Glucose_31
+Glucose_32
+Glucose_33
+Glucose_34
+Glucose_35
+Glucose_36
+Glucose_37
+Glucose_38
+Glucose_39
+Glucose_40
+Glucose_41
+Glucose_42
+Glucose_43
+Glucose_44
+Glucose_45
+Glucose_46
+Glucose_47
+Glucose_48
+Heart rate_1
+Heart rate_2
+Heart rate_3
+Heart rate_4
+Heart rate_5
+Heart rate_6
+Heart rate_7
+Heart rate_8
+Heart rate_9
+Heart rate_10
+Heart rate_11
+Heart rate_12
+Heart rate_13
+Heart rate_14
+Heart rate_15
+Heart rate_16
+Heart rate_17
+Heart rate_18
+Heart rate_19
+Heart rate_20
+Heart rate_21
+Heart rate_22
+Heart rate_23
+Heart rate_24
+Heart rate_25
+Heart rate_26
+Heart rate_27
+Heart rate_28
+Heart rate_29
+Heart rate_30
+Heart rate_31
+Heart rate_32
+Heart rate_33
+Heart rate_34
+Heart rate_35
+Heart rate_36
+Heart rate_37
+Heart rate_38
+Heart rate_39
+Heart rate_40
+Heart rate_41
+Heart rate_42
+Heart rate_43
+Heart rate_44
+Heart rate_45
+Heart rate_46
+Heart rate_47
+Heart rate_48
+Systolic BP_1
+Systolic BP_2
+Systolic BP_3
+Systolic BP_4
+Systolic BP_5
+Systolic BP_6
+Systolic BP_7
+Systolic BP_8
+Systolic BP_9
+Systolic BP_10
+Systolic BP_11
+Systolic BP_12
+Systolic BP_13
+Systolic BP_14
+Systolic BP_15
+Systolic BP_16
+Systolic BP_17
+Systolic BP_18
+Systolic BP_19
+Systolic BP_20
+Systolic BP_21
+Systolic BP_22
+Systolic BP_23
+Systolic BP_24
+Systolic BP_25
+Systolic BP_26
+Systolic BP_27
+Systolic BP_28
+Systolic BP_29
+Systolic BP_30
+Systolic BP_31
+Systolic BP_32
+Systolic BP_33
+Systolic BP_34
+Systolic BP_35
+Systolic BP_36
+Systolic BP_37
+Systolic BP_38
+Systolic BP_39
+Systolic BP_40
+Systolic BP_41
+Systolic BP_42
+Systolic BP_43
+Systolic BP_44
+Systolic BP_45
+Systolic BP_46
+Systolic BP_47
+Systolic BP_48
+Diastolic BP_1
+Diastolic BP_2
+Diastolic BP_3
+Diastolic BP_4
+Diastolic BP_5
+Diastolic BP_6
+Diastolic BP_7
+Diastolic BP_8
+Diastolic BP_9
+Diastolic BP_10
+Diastolic BP_11
+Diastolic BP_12
+Diastolic BP_13
+Diastolic BP_14
+Diastolic BP_15
+Diastolic BP_16
+Diastolic BP_17
+Diastolic BP_18
+Diastolic BP_19
+Diastolic BP_20
+Diastolic BP_21
+Diastolic BP_22
+Diastolic BP_23
+Diastolic BP_24
+Diastolic BP_25
+Diastolic BP_26
+Diastolic BP_27
+Diastolic BP_28
+Diastolic BP_29
+Diastolic BP_30
+Diastolic BP_31
+Diastolic BP_32
+Diastolic BP_33
+Diastolic BP_34
+Diastolic BP_35
+Diastolic BP_36
+Diastolic BP_37
+Diastolic BP_38
+Diastolic BP_39
+Diastolic BP_40
+Diastolic BP_41
+Diastolic BP_42
+Diastolic BP_43
+Diastolic BP_44
+Diastolic BP_45
+Diastolic BP_46
+Diastolic BP_47
+Diastolic BP_48
+Respiratory rate_1
+Respiratory rate_2
+Respiratory rate_3
+Respiratory rate_4
+Respiratory rate_5
+Respiratory rate_6
+Respiratory rate_7
+Respiratory rate_8
+Respiratory rate_9
+Respiratory rate_10
+Respiratory rate_11
+Respiratory rate_12
+Respiratory rate_13
+Respiratory rate_14
+Respiratory rate_15
+Respiratory rate_16
+Respiratory rate_17
+Respiratory rate_18
+Respiratory rate_19
+Respiratory rate_20
+Respiratory rate_21
+Respiratory rate_22
+Respiratory rate_23
+Respiratory rate_24
+Respiratory rate_25
+Respiratory rate_26
+Respiratory rate_27
+Respiratory rate_28
+Respiratory rate_29
+Respiratory rate_30
+Respiratory rate_31
+Respiratory rate_32
+Respiratory rate_33
+Respiratory rate_34
+Respiratory rate_35
+Respiratory rate_36
+Respiratory rate_37
+Respiratory rate_38
+Respiratory rate_39
+Respiratory rate_40
+Respiratory rate_41
+Respiratory rate_42
+Respiratory rate_43
+Respiratory rate_44
+Respiratory rate_45
+Respiratory rate_46
+Respiratory rate_47
+Respiratory rate_48
+Oxygen saturation_1
+Oxygen saturation_2
+Oxygen saturation_3
+Oxygen saturation_4
+Oxygen saturation_5
+Oxygen saturation_6
+Oxygen saturation_7
+Oxygen saturation_8
+Oxygen saturation_9
+Oxygen saturation_10
+Oxygen saturation_11
+Oxygen saturation_12
+Oxygen saturation_13
+Oxygen saturation_14
+Oxygen saturation_15
+Oxygen saturation_16
+Oxygen saturation_17
+Oxygen saturation_18
+Oxygen saturation_19
+Oxygen saturation_20
+Oxygen saturation_21
+Oxygen saturation_22
+Oxygen saturation_23
+Oxygen saturation_24
+Oxygen saturation_25
+Oxygen saturation_26
+Oxygen saturation_27
+Oxygen saturation_28
+Oxygen saturation_29
+Oxygen saturation_30
+Oxygen saturation_31
+Oxygen saturation_32
+Oxygen saturation_33
+Oxygen saturation_34
+Oxygen saturation_35
+Oxygen saturation_36
+Oxygen saturation_37
+Oxygen saturation_38
+Oxygen saturation_39
+Oxygen saturation_40
+Oxygen saturation_41
+Oxygen saturation_42
+Oxygen saturation_43
+Oxygen saturation_44
+Oxygen saturation_45
+Oxygen saturation_46
+Oxygen saturation_47
+Oxygen saturation_48
+Age
+Female gender
+Male gender
+Asian ethnicity
+Black ethnicity
+Hispanic ethnicity
+Native american
+Other ethnicity
+Ethnicity unknown
+White ethnicity
+Elective admission
+Emergency admission
+Urgent admission
+Ventilation
+Vasopressor
+Sedative

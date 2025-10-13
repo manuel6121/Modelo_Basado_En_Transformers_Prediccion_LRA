@@ -1,0 +1,22 @@
+{
+  "pca_components": 256,
+  "pca_random_state": 42,
+  "xgb_params": {
+    "objective": "binary:logistic",
+    "eval_metric": "aucpr",
+    "eta": 0.05,
+    "max_depth": 4,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "min_child_weight": 2,
+    "reg_lambda": 2.0,
+    "reg_alpha": 0.0,
+    "tree_method": "hist",
+    "seed": 42
+  },
+  "best_iteration": 1402,
+  "best_ntree_limit": null,
+  "best_val_auprc": 0.9733534454244878,
+  "threshold_f1_val": 0.43999999999999995,
+  "threshold_recall90_val": 0.4049999999999999
+}
